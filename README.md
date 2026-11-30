@@ -26,16 +26,16 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <p><i>R · Quarto dashboard</i><br><a href="https://emmabranch.github.io/bc-housing-indicators/">Live site</a> · <a href="https://github.com/emmabranch/bc-housing-indicators">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://emmabranch.github.io/bc-fish-stock-status/"><img src="images/bc-fish-stock-status.png" alt="BC fish stock status"></a>
-<p><b><a href="https://emmabranch.github.io/bc-fish-stock-status/">BC fish stock status</a></b><br>An exploratory rapid assessment toolkit for ten BC fish and shellfish stocks.</p>
-<p><i>R · Quarto · closeread</i><br><a href="https://emmabranch.github.io/bc-fish-stock-status/">Live site</a> · <a href="https://github.com/emmabranch/bc-fish-stock-status">Code</a></p>
+<a href="https://emmabranch.github.io/bc-lightstation-qc/"><img src="images/bc-lightstation-qc.png" alt="BC lightstation sea temperatures"></a>
+<p><b><a href="https://emmabranch.github.io/bc-lightstation-qc/">BC lightstation sea temperatures</a></b><br>QARTOD quality control for about 140,000 daily ocean temperatures, published with a DOI.</p>
+<p><i>R · ERDDAP · NetCDF</i><br><a href="https://emmabranch.github.io/bc-lightstation-qc/">Live site</a> · <a href="https://github.com/emmabranch/bc-lightstation-qc">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://emmabranch.github.io/bc-lightstation-qc/"><img src="images/bc-lightstation-qc.png" alt="BC lightstation sea temperatures"></a>
-<p><b><a href="https://emmabranch.github.io/bc-lightstation-qc/">BC lightstation sea temperatures</a></b><br>QARTOD quality control for about 140,000 daily ocean temperatures, published with a DOI.</p>
-<p><i>R · ERDDAP · NetCDF</i><br><a href="https://emmabranch.github.io/bc-lightstation-qc/">Live site</a> · <a href="https://github.com/emmabranch/bc-lightstation-qc">Code</a></p>
+<a href="https://emmabranch.github.io/bc-fish-stock-status/"><img src="images/bc-fish-stock-status.png" alt="BC fish stock status"></a>
+<p><b><a href="https://emmabranch.github.io/bc-fish-stock-status/">BC fish stock status</a></b><br>An exploratory rapid assessment toolkit for ten BC fish and shellfish stocks.</p>
+<p><i>R · Quarto · closeread</i><br><a href="https://emmabranch.github.io/bc-fish-stock-status/">Live site</a> · <a href="https://github.com/emmabranch/bc-fish-stock-status">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-wildfire-bigquery/"><img src="images/bc-wildfire-bigquery.png" alt="BC wildfire history in BigQuery"></a>
@@ -45,14 +45,26 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://emmabranch.github.io/vch-climate-equity-profile/"><img src="images/vch-climate-equity-profile.png" alt="Climate resilience and equity profile of VCH communities"></a>
-<p><b><a href="https://emmabranch.github.io/vch-climate-equity-profile/">Climate resilience and equity profile of VCH communities</a></b><br>Social vulnerability to heat and smoke, alongside green cover, with a briefing note.</p>
-<p><i>R · leaflet · Quarto</i><br><a href="https://emmabranch.github.io/vch-climate-equity-profile/">Live site</a> · <a href="https://github.com/emmabranch/vch-climate-equity-profile">Code</a></p>
+<a href="https://emmabranch.github.io/ontario-claims-caribou/"><img src="images/ontario-claims-caribou.png" alt="Mining claims and caribou"></a>
+<p><b><a href="https://emmabranch.github.io/ontario-claims-caribou/">Mining claims and caribou</a></b><br>Active mining claims cover about 50,900 km², or 10.6%, of Ontario's woodland caribou ranges.</p>
+<p><i>Python · R · QGIS</i><br><a href="https://emmabranch.github.io/ontario-claims-caribou/">Live site</a> · <a href="https://github.com/emmabranch/ontario-claims-caribou">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/"><img src="images/bc-salmon-explorer.png" alt="BC Salmon Explorer"></a>
 <p><b><a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/">BC Salmon Explorer</a></b><br>A Shiny app mapping 6,988 spawning streams, with Conservation Unit trends from mixed models.</p>
 <p><i>R · Shiny · leaflet</i><br><a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/">Live app</a> · <a href="https://github.com/emmabranch/bc-salmon-explorer">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://emmabranch.github.io/vch-climate-equity-profile/"><img src="images/vch-climate-equity-profile.png" alt="Climate resilience and equity profile of VCH communities"></a>
+<p><b><a href="https://emmabranch.github.io/vch-climate-equity-profile/">Climate resilience and equity profile of VCH communities</a></b><br>Social vulnerability to heat and smoke, alongside green cover, with a briefing note.</p>
+<p><i>R · leaflet · Quarto</i><br><a href="https://emmabranch.github.io/vch-climate-equity-profile/">Live site</a> · <a href="https://github.com/emmabranch/vch-climate-equity-profile">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://emmabranch.github.io/scotland-seas-indicators/"><img src="images/scotland-seas-indicators.png" alt="State of Scotland's Seas"></a>
+<p><b><a href="https://emmabranch.github.io/scotland-seas-indicators/">State of Scotland's Seas</a></b><br>An independent indicator report card: seabirds after avian flu, seals, salmon, sea temperature, and protected areas.</p>
+<p><i>R · Quarto · leaflet · Observable JS</i><br><a href="https://emmabranch.github.io/scotland-seas-indicators/">Live site</a> · <a href="https://github.com/emmabranch/scotland-seas-indicators">Code</a></p>
 </td>
 </tr>
 <tr>
@@ -65,18 +77,6 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <a href="https://emmabranch.github.io/gravel-geometry/"><img src="images/gravel-geometry.png" alt="Gravel geometry explorer"></a>
 <p><b><a href="https://emmabranch.github.io/gravel-geometry/">Gravel geometry explorer</a></b><br>24 gravel bikes compared and drawn to scale, with a rider overlay, a geometry builder, and five epi studies.</p>
 <p><i>R · Quarto · Observable JS</i><br><a href="https://emmabranch.github.io/gravel-geometry/">Live site</a> · <a href="https://github.com/emmabranch/gravel-geometry">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://emmabranch.github.io/ontario-claims-caribou/"><img src="images/ontario-claims-caribou.png" alt="Mining claims and caribou"></a>
-<p><b><a href="https://emmabranch.github.io/ontario-claims-caribou/">Mining claims and caribou</a></b><br>Active mining claims cover about 50,900 km², or 10.6%, of Ontario's woodland caribou ranges.</p>
-<p><i>Python · R · QGIS</i><br><a href="https://emmabranch.github.io/ontario-claims-caribou/">Live site</a> · <a href="https://github.com/emmabranch/ontario-claims-caribou">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://emmabranch.github.io/scotland-seas-indicators/"><img src="images/scotland-seas-indicators.png" alt="State of Scotland's Seas"></a>
-<p><b><a href="https://emmabranch.github.io/scotland-seas-indicators/">State of Scotland's Seas</a></b><br>An independent indicator report card: seabirds after avian flu, seals, salmon, sea temperature, and protected areas.</p>
-<p><i>R · Quarto · leaflet · Observable JS</i><br><a href="https://emmabranch.github.io/scotland-seas-indicators/">Live site</a> · <a href="https://github.com/emmabranch/scotland-seas-indicators">Code</a></p>
 </td>
 </tr>
 </table>
