@@ -75,7 +75,7 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 </td>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/gravel-geometry/"><img src="images/gravel-geometry.png" alt="Gravel geometry explorer"></a>
-<p><b><a href="https://emmabranch.github.io/gravel-geometry/">Gravel geometry explorer</a></b><br>24 gravel bikes compared and drawn to scale, with a rider overlay, a geometry builder, and five epi studies.</p>
+<p><b><a href="https://emmabranch.github.io/gravel-geometry/">Gravel geometry explorer</a></b><br>25 gravel bikes compared and drawn to scale, with a rider overlay, a fit matcher, a modern vs traditional study, and five epi studies.</p>
 <p><i>R · Quarto · Observable JS</i><br><a href="https://emmabranch.github.io/gravel-geometry/">Live site</a> · <a href="https://github.com/emmabranch/gravel-geometry">Code</a></p>
 </td>
 </tr>
@@ -178,7 +178,7 @@ What do 26 years of bicycle recalls say about which parts fail? I treated recall
 <details>
 <summary><b>📐 Gravel geometry explorer: published geometry, compared and drawn to scale</b></summary>
 
-How different are gravel bikes really, once you look past the marketing? I typed in every size of 24 current gravel bikes from 19 brands from the manufacturers' own charts, checked each chart against itself, and built a site to explore them: a stack and reach scatter, side-by-side comparisons drawn to scale, a stick-figure rider on every size with fit flags calibrated against manufacturers' size charts, a geometry builder, and diagrams of how trail, wheelbase, and bottom bracket drop change handling. A page of five small epi studies applies Bland–Altman agreement, growth-chart centiles, an equity comparison for smaller riders, cluster analysis with Cohen's kappa, and a secular trend comparison of older generations from archived charts. It is an independent project using published data.
+How different are gravel bikes really, once you look past the marketing? I typed in every size of 25 current gravel bikes from 20 brands from the manufacturers' own charts, checked each chart against itself, and built a site to explore them: a stack and reach scatter, side-by-side comparisons drawn to scale, a stick-figure rider on every size with fit flags calibrated against manufacturers' size charts, a geometry builder, and diagrams of how trail, wheelbase, and bottom bracket drop change handling. A modern vs traditional study compares eight bikes at the handlebar rather than the frame, and estimates where the rider's weight sits on every size from body segment masses. A page of five small epi studies applies Bland–Altman agreement, growth-chart centiles, an equity comparison for smaller riders, cluster analysis with Cohen's kappa, and a secular trend comparison of older generations from archived charts. It is an independent project using published data.
 - **Tools:** R (tidyverse, quantreg), Quarto, Observable JS and Observable Plot, GitHub Pages
 - [Live site](https://emmabranch.github.io/gravel-geometry/) | [Compare](https://emmabranch.github.io/gravel-geometry/compare.html) | [Code](https://github.com/emmabranch/gravel-geometry)
 
