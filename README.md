@@ -62,8 +62,8 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <p><i>R · Shiny · leaflet</i><br><a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/">Live app</a> · <a href="https://github.com/emmabranch/bc-salmon-explorer">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://emmabranch.github.io/vch-climate-equity-profile/"><img src="images/vch-climate-equity-profile.png" alt="Climate resilience and equity profile of VCH communities"></a>
-<p><b><a href="https://emmabranch.github.io/vch-climate-equity-profile/">Climate resilience and equity profile of VCH communities</a></b><br>Social vulnerability to heat and smoke, alongside green cover, with a briefing note.</p>
+<a href="https://emmabranch.github.io/vch-climate-equity-profile/"><img src="images/vch-climate-equity-profile.png" alt="VCH climate equity profile"></a>
+<p><b><a href="https://emmabranch.github.io/vch-climate-equity-profile/">VCH climate equity profile</a></b><br>Social vulnerability to heat and smoke, alongside green cover, with a briefing note.</p>
 <p><i>R · leaflet · Quarto</i><br><a href="https://emmabranch.github.io/vch-climate-equity-profile/">Live site</a> · <a href="https://github.com/emmabranch/vch-climate-equity-profile">Code</a></p>
 </td>
 </tr>
@@ -156,7 +156,7 @@ Is British Columbia seeing more wildfires, or just bigger ones? I loaded 76 fire
 </details>
 
 <details>
-<summary><b>🌡️ Climate resilience and equity profile of VCH communities</b></summary>
+<summary><b>🌡️ VCH climate equity profile</b></summary>
 
 Which communities in the Vancouver Coastal Health region are most socially vulnerable to extreme heat and wildfire smoke, and do they also have less green cover? I built a transparent social vulnerability index for 1,773 dissemination areas (small, neighbourhood-sized census areas) from 2021 Census data, validated it against Statistics Canada's Canadian Index of Social Vulnerability (rho = 0.74), and mapped it alongside vegetation cover: the most vulnerable fifth of urban neighbourhoods has about 25% green cover, compared with 35% in the least vulnerable. A two-page briefing for Medical Health Officers and planners draws on VCH's own lived-experience research.
 - **Tools:** R, sf, leaflet, Quarto, GitHub Pages
