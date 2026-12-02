@@ -22,8 +22,8 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/redcap-starter-kit/"><img src="images/redcap-starter-kit.png" alt="REDCap starter kit"></a>
-<p><b><a href="https://emmabranch.github.io/redcap-starter-kit/">REDCap starter kit</a></b><br>From REDCap project to quality-checked report, with dictionary-driven cleaning and six data quality checks.</p>
-<p><i>R · REDCap · Quarto</i><br><a href="https://emmabranch.github.io/redcap-starter-kit/">Live site</a> · <a href="https://github.com/emmabranch/redcap-starter-kit">Code</a></p>
+<p><b><a href="https://emmabranch.github.io/redcap-starter-kit/">REDCap starter kit</a></b><br>A national health survey rebuilt as a REDCap project, then cleaned, quality-checked, and analyzed with survey weights: who in BC has no regular health care provider.</p>
+<p><i>R · REDCap · Quarto · Leaflet</i><br><a href="https://emmabranch.github.io/redcap-starter-kit/">Live site</a> · <a href="https://github.com/emmabranch/redcap-starter-kit">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-housing-indicators/"><img src="images/bc-housing-indicators.png" alt="BC municipal housing indicators"></a>
@@ -110,11 +110,11 @@ Whale sightings in the Salish Sea have soared, but so has the number of people w
 </details>
 
 <details>
-<summary><b>📋 REDCap starter kit: from REDCap project to quality-checked report</b></summary>
+<summary><b>📋 REDCap starter kit: from survey data to REDCap to report</b></summary>
 
-How do you get from a REDCap project to clean, documented analysis data without hand-editing spreadsheets? This kit pulls records from REDCap with REDCapR, uses the project's own data dictionary to drive cleaning and labelling, runs six data quality checks, and renders a Quarto status report. It is demonstrated on a fictional pregnancy cohort with synthetic data, and the checks catch all 18 data problems planted in it.
+How do you get from a REDCap project to clean, analysis-ready data and a report people can use? This kit takes the Canadian Community Health Survey (CCHS) 2022 public use microdata file and rebuilds it as a REDCap project, with a data dictionary built from the Statistics Canada codebook. It then pulls the records with REDCapR, cleans and labels them from the dictionary, runs four data quality checks, and estimates who in BC has no regular health care provider, using the survey's 1,000 bootstrap weights and Statistics Canada's release rules. The results go into a Quarto report and a summary page with a map by health service delivery area.
 
-- **Tools:** R (REDCapR, tidyverse, gt), Quarto, GitHub Pages
+- **Tools:** R (REDCapR, tidyverse, gt, sf, bcdata, leaflet), Quarto, GitHub Pages
 - [Live site](https://emmabranch.github.io/redcap-starter-kit/) | [Code](https://github.com/emmabranch/redcap-starter-kit)
 
 </details>
