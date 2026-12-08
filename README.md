@@ -9,6 +9,18 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://emmabranch.github.io/bc-white-christmas/"><img src="images/bc-white-christmas.png" alt="Will it be a white Christmas?"></a>
+<p><b><a href="https://emmabranch.github.io/bc-white-christmas/">Will it be a white Christmas?</a></b><br>Odds of snow on Christmas morning at 211 BC places since 1955, how they have changed by decade, and a map to look up your town.</p>
+<p><i>R · Quarto · plotly · Leaflet</i><br><a href="https://emmabranch.github.io/bc-white-christmas/">Live site</a> · <a href="https://github.com/emmabranch/bc-white-christmas">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://emmabranch.github.io/bc-cascadia-scenario/"><img src="images/bc-cascadia-scenario.png" alt="The Big One, Block by Block"></a>
+<p><b><a href="https://emmabranch.github.io/bc-cascadia-scenario/">The Big One, Block by Block</a></b><br>Who lives where NRCan's Cascadia M9.0 earthquake scenario would do the most damage, for 5,584 neighbourhoods in southwest BC.</p>
+<p><i>R · Quarto · Observable Plot · Leaflet</i><br><a href="https://emmabranch.github.io/bc-cascadia-scenario/">Live site</a> · <a href="https://github.com/emmabranch/bc-cascadia-scenario">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-bear-conflict/"><img src="images/bc-bear-conflict.png" alt="Bears, berries, and bins"></a>
 <p><b><a href="https://emmabranch.github.io/bc-bear-conflict/">Bears, berries, and bins</a></b><br>Black bear conflict calls and outcomes in BC since 2011, with count models testing salmon, weather, and wildfire.</p>
 <p><i>R · Quarto · plotly · Leaflet</i><br><a href="https://emmabranch.github.io/bc-bear-conflict/">Live site</a> · <a href="https://github.com/emmabranch/bc-bear-conflict">Code</a></p>
@@ -57,13 +69,13 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://emmabranch.github.io/bc-wildfire-bigquery/"><img src="images/bc-wildfire-bigquery.png" alt="BC wildfire history in BigQuery"></a>
-<p><b><a href="https://emmabranch.github.io/bc-wildfire-bigquery/">BC wildfire history in BigQuery</a></b><br>76 fire seasons analysed with SQL and BigQuery GIS: not more fires, but far more area burned.</p>
+<a href="https://emmabranch.github.io/bc-wildfire-bigquery/"><img src="images/bc-wildfire-bigquery.png" alt="BC wildfire history"></a>
+<p><b><a href="https://emmabranch.github.io/bc-wildfire-bigquery/">BC wildfire history</a></b><br>76 fire seasons analysed with SQL and BigQuery GIS: not more fires, but far more area burned.</p>
 <p><i>SQL · BigQuery GIS · R</i><br><a href="https://emmabranch.github.io/bc-wildfire-bigquery/">Live site</a> · <a href="https://github.com/emmabranch/bc-wildfire-bigquery">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://emmabranch.github.io/ontario-claims-caribou/"><img src="images/ontario-claims-caribou.png" alt="Mining claims and caribou"></a>
-<p><b><a href="https://emmabranch.github.io/ontario-claims-caribou/">Mining claims and caribou</a></b><br>Active mining claims cover about 50,900 km², or 10.6%, of Ontario's woodland caribou ranges.</p>
+<a href="https://emmabranch.github.io/ontario-claims-caribou/"><img src="images/ontario-claims-caribou.png" alt="Ontario mining claims and caribou"></a>
+<p><b><a href="https://emmabranch.github.io/ontario-claims-caribou/">Ontario mining claims and caribou</a></b><br>Active mining claims cover about 50,900 km², or 10.6%, of Ontario's woodland caribou ranges.</p>
 <p><i>Python · R · QGIS</i><br><a href="https://emmabranch.github.io/ontario-claims-caribou/">Live site</a> · <a href="https://github.com/emmabranch/ontario-claims-caribou">Code</a></p>
 </td>
 </tr>
@@ -97,13 +109,32 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <p><b><a href="https://emmabranch.github.io/gravel-geometry/">Gravel geometry explorer</a></b><br>25 gravel bikes compared and drawn to scale, with a rider overlay, a fit matcher, a modern vs traditional study, and five epi studies.</p>
 <p><i>R · Quarto · Observable JS</i><br><a href="https://emmabranch.github.io/gravel-geometry/">Live site</a> · <a href="https://github.com/emmabranch/gravel-geometry">Code</a></p>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
 ### More about each project
 
 <details>
-<summary><b>🐻 Bears, berries, and bins: black bear conflict in British Columbia</b></summary>
+<summary><b>🎄 Will it be a white Christmas? Odds of snow on Christmas morning in BC, 1955 to 2025</b></summary>
+
+What are the odds of snow on the ground on Christmas morning in your BC town, and have they changed? This project uses Environment and Climate Change Canada daily climate data for every BC station, joins nearby stations into long records for 211 places, and applies ECCC's definition of a white Christmas (at least 2 cm of snow on the ground). It reports each place's share with Wilson confidence intervals, estimates the change by decade and between 1961 to 1990 and 1991 to 2025 as rate ratios from modified Poisson models with place fixed effects and cluster-robust standard errors, and runs sensitivity analyses on the snow threshold, a balanced panel of long-running stations, and anchor stations only. It also compares El Niño and La Niña years and elevation bands, and treats snow a week before as a screening test. The site has a look-up-your-town Leaflet map, plotly charts, and a Resources page for journalists.
+- **Tools:** R (dplyr, httr2, plotly, leaflet, DT), Quarto
+- [Live site](https://emmabranch.github.io/bc-white-christmas/) | [Code](https://github.com/emmabranch/bc-white-christmas)
+
+</details>
+
+<details>
+<summary><b>☕ The Big One, Block by Block: a Cascadia M9.0 earthquake scenario, neighbourhood by neighbourhood</b></summary>
+
+Who lives where a magnitude 9.0 Cascadia earthquake would do the most damage? This project joins Natural Resources Canada's Cascadia Interface Best Fault scenario (OpenDRR, Open Government Licence – Canada) to the 2021 census for 5,584 dissemination areas in southwest BC. It reports rate ratios with cluster bootstrap confidence intervals for living in the most affected fifth of neighbourhoods, concentration indices and Gini coefficients, a day versus night death rate ratio, a retrofit "number needed to treat", sensitivity analyses, and a first look at river floodplains. The site has a scroll story through Victoria, Port Alberni, Vancouver, and Richmond, interactive Observable Plot charts, and a Leaflet map with address search. It is a scenario, not a prediction.
+- **Tools:** R (sf, rmapshaper, dplyr), Quarto (closeread), Observable Plot, Leaflet
+- [Live site](https://emmabranch.github.io/bc-cascadia-scenario/) | [Code](https://github.com/emmabranch/bc-cascadia-scenario)
+
+</details>
+
+<details>
+<summary><b>🐻 Bears, berries, and bins: black bear conflict calls and outcomes in British Columbia, 2011 to 2026, and what tracks them</b></summary>
 
 How often do people in BC call about black bears, how often does a call end with a bear being killed, and do the usual explanations hold up? This project reads the BC Conservation Officer Service predator statistics (monthly, April 2011 to 2026) and treats conflict calls as surveillance data. It models trends and seasonality with negative binomial regression, flags unusually busy years with observed versus expected counts and prediction intervals, calculates outcome rates per 100 attended calls with a sensitivity analysis for the 2025 change from "destroyed" to "dispatched" and "euthanized", and tests salmon spawners, spring and summer weather, and area burned as explanations. The site has interactive plotly charts and a Leaflet map of bears killed by community. It is analysis-only: the source tables are not reproduced or redistributed.
 - **Tools:** R (MASS, xml2, pdftools, plotly, leaflet), Quarto
@@ -121,7 +152,7 @@ What happens when standard species distribution modelling meets biased, unverifi
 </details>
 
 <details>
-<summary><b>⚖️ Tipping the Scales: sex differences in recorded chronic disease across Canada</b></summary>
+<summary><b>⚖️ Tipping the Scales: who gets diagnosed, across Canada</b></summary>
 
 How do recorded rates of chronic disease differ between females and males, and does that gap change by province, age, and year? This site uses the Public Health Agency of Canada's Canadian Chronic Disease Surveillance System (CCDSS) open data for 21 conditions, 2000-01 to 2024-25, and calculates female to male ratios of age-standardized rates with 95% confidence intervals. It lists 14 findings checked against the data, with published research on possible reasons, and has interactive pages by place, age, and year. A Deep dive page adds rate differences, a random-effects meta-analysis of variation between provinces and territories, and trends in each ratio. Results can be downloaded as CSV files.
 - **Tools:** Python (pandas, NumPy, SciPy), Quarto, JavaScript and SVG
@@ -139,7 +170,7 @@ Whale sightings in the Salish Sea have soared, but so has the number of people w
 </details>
 
 <details>
-<summary><b>📋 REDCap starter kit: from survey data to REDCap to report</b></summary>
+<summary><b>📋 REDCap starter kit: from raw survey file to a finding</b></summary>
 
 How do you get from a REDCap project to clean, analysis-ready data and a report people can use? This kit takes the Canadian Community Health Survey (CCHS) 2022 public use microdata file and rebuilds it as a REDCap project, with a data dictionary built from the Statistics Canada codebook. It then pulls the records with REDCapR, cleans and labels them from the dictionary, runs four data quality checks, and estimates who in BC has no regular health care provider, using the survey's 1,000 bootstrap weights and Statistics Canada's release rules. The results go into a Quarto report and a summary page with a map by health service delivery area.
 
@@ -149,7 +180,7 @@ How do you get from a REDCap project to clean, analysis-ready data and a report 
 </details>
 
 <details>
-<summary><b>🏘️ BC municipal housing indicators: a documented performance scorecard</b></summary>
+<summary><b>🏘️ BC municipal housing indicators: a scorecard for 40 municipalities</b></summary>
 
 How are the 40 BC municipalities with provincial housing targets doing on supply, need, affordability, and rental vacancy? I built a reproducible R pipeline that combines Statistics Canada Census data, CMHC rental and construction data, and *Housing Supply Act* target results into a tidy indicator database, with an indicator framework that sets out the definition, source, comparator, status rule, and limitations for each of nine indicators. A Quarto dashboard shows red, amber, and green status against targets and BC benchmarks, with an interactive map, and a parameterised template renders a two-page report card for every municipality. Data quality checks caught 6 of 40 incorrect geography codes, the pipeline reproduces Statistics Canada's published BC core housing need rates exactly, and each hand-compiled target value records its source and whether it was verified. Year 1 housing target results are available for 30 of the 40 municipalities so far, and 18 of those 30 met their target. This is a learning project using public data, not affiliated with BC Housing or the Government of BC.
 - **Tools:** R (tidyverse, cansim, cmhc, sf, leaflet, reactable), Quarto dashboards and parameterised reports, GitHub Pages
@@ -158,7 +189,7 @@ How are the 40 BC municipalities with provincial housing targets doing on supply
 </details>
 
 <details>
-<summary><b>🎣 BC fish stock status: an exploratory rapid assessment toolkit</b></summary>
+<summary><b>🎣 BC fish stock status: ten fish and shellfish stocks, and the evidence behind each one</b></summary>
 
 What do public data actually tell us about the status of BC's fish and shellfish stocks, and where do they run out? I combined DFO's 2024 Sustainability Survey for Fisheries with the RAM Legacy Stock Assessment Database to build a documented database for ten stocks across six species, including five Pacific herring areas. Each stock gets a data tier, a biomass-to-limit-reference-point indicator, and rule-based data gap flags, and a parameterised Quarto template renders a two-page summary for any stock. The latest estimates were consistent with all seven DFO 2024 status zones that could be compared. Only two of the ten stocks had both biomass and fishing-pressure ratios relative to MSY, and two relied on DFO's survey response alone. This is not an official assessment.
 - **Tools:** R (tidyverse, leaflet, plotly, patchwork), Quarto (Typst PDF reports, closeread scrollytelling), GitHub Pages
@@ -167,7 +198,7 @@ What do public data actually tell us about the status of BC's fish and shellfish
 </details>
 
 <details>
-<summary><b>🌊 BC lightstation sea temperatures: quality control and the 2014 to 2016 marine heatwave</b></summary>
+<summary><b>🌊 BC lightstation sea temperatures: checked, documented, and mapped</b></summary>
 
 How do you turn decades of hand-collected ocean temperatures into data others can trust and reuse? I took daily sea surface temperatures from 12 BC lightstations (about 140,000 observations since 1991) from CIOOS Pacific's ERDDAP server and applied automated quality control based on the IOOS QARTOD manuals, tuning each test to the data and documenting every decision. About 1% of values were flagged, and the checks turned up periods of whole-degree recording at several stations. The cleaned data are published as a CF and ACDD compliant NetCDF file with a data dictionary and archived with a DOI. Maps and a heatmap show the 2014 to 2016 marine heatwave reaching the BC coast.
 - **Tools:** R (rerddap, ncdf4, sf, leaflet, gganimate), Quarto, IOOS Compliance Checker, Zenodo
@@ -176,7 +207,7 @@ How do you turn decades of hand-collected ocean temperatures into data others ca
 </details>
 
 <details>
-<summary><b>🔥 BC wildfire history in BigQuery</b></summary>
+<summary><b>🔥 BC wildfire history: fewer fires, but more large ones and more area burned</b></summary>
 
 Is British Columbia seeing more wildfires, or just bigger ones? I loaded 76 fire seasons of BC Wildfire Service records (about 225,000 fire points and perimeters, 1950 to 2025) into Google BigQuery and analysed them with SQL and BigQuery GIS. The number of fires each year hasn't increased, but area burned has soared: from 2020 to 2025, an average of 1.1 million hectares burned each year, around ten times the average in earlier decades. A spatial query shows how much land has burned within 50 km of five BC communities, decade by decade.
 - **Tools:** Google BigQuery, BigQuery GIS, SQL, R (bcdata, sf, bigrquery, ggplot2)
@@ -185,7 +216,7 @@ Is British Columbia seeing more wildfires, or just bigger ones? I loaded 76 fire
 </details>
 
 <details>
-<summary><b>🌡️ VCH climate equity profile</b></summary>
+<summary><b>🌡️ VCH climate equity profile: social vulnerability and green cover, by neighbourhood</b></summary>
 
 Which communities in the Vancouver Coastal Health region are most socially vulnerable to extreme heat and wildfire smoke, and do they also have less green cover? I built a transparent social vulnerability index for 1,773 dissemination areas (small, neighbourhood-sized census areas) from 2021 Census data, validated it against Statistics Canada's Canadian Index of Social Vulnerability (rho = 0.74), and mapped it alongside vegetation cover: the most vulnerable fifth of urban neighbourhoods has about 25% green cover, compared with 35% in the least vulnerable. A two-page briefing for Medical Health Officers and planners draws on VCH's own lived-experience research.
 - **Tools:** R, sf, leaflet, Quarto, GitHub Pages
@@ -194,7 +225,7 @@ Which communities in the Vancouver Coastal Health region are most socially vulne
 </details>
 
 <details>
-<summary><b>🐟 BC Salmon Explorer</b></summary>
+<summary><b>🐟 BC Salmon Explorer: spawner counts from 6,988 streams, by species, region, and Conservation Unit</b></summary>
 
 How are BC’s wild salmon doing? This interactive Shiny app maps nearly 7,000 spawning streams from the Fraser to the Yukon. You can filter by species, region, and Conservation Unit, then see which populations are declining, holding steady, or recovering, based on mixed-effects models of 30 years of spawner counts, with unit tests and an autocorrelation sensitivity check.
 - **Tools:** R (Shiny, bslib, leaflet, plotly, lme4, glmmTMB, testthat)
@@ -204,7 +235,7 @@ How are BC’s wild salmon doing? This interactive Shiny app maps nearly 7,000 s
 </details>
 
 <details>
-<summary><b>🦌 Mining claims and caribou ranges in Ontario</b></summary>
+<summary><b>🦌 Ontario mining claims and caribou: how much caribou range is staked?</b></summary>
 
 How much of Ontario's woodland caribou habitat is staked for mineral exploration? Active mining claims now cover about 50,900 km², or 10.6%, of Ontario's woodland caribou ranges (nearly the size of Nova Scotia), including almost a third of the Sydney range in the northwest. This project pulls the province's claims data automatically with Python and R, measures the overlap with each range, and maps how staking has shifted since 2018, including a 2025 jump when 60% of newly staked land fell inside caribou range.
 - **Tools:** Python, R, QGIS
@@ -213,7 +244,7 @@ How much of Ontario's woodland caribou habitat is staked for mineral exploration
 </details>
 
 <details>
-<summary><b>🚲 Bike recall surveillance: which parts fail, and what is changing</b></summary>
+<summary><b>🚲 Bike recall surveillance: which parts fail, which hazards follow, and what is changing</b></summary>
 
 What do 26 years of bicycle recalls say about which parts fail? I treated recall notices from the US Consumer Product Safety Commission and Health Canada as passive surveillance data: a written case definition decides what counts, record linkage joins recalls published in both countries into 508 events, and transparent rules classify each one by product, failed part, and hazard. The rules were checked against a hand-labelled holdout sample (product form 97% agreement, kappa 0.96). Most recalls (91%) involve a fall or crash hazard, forks are the most common failed part, and e-bike recalls rose from 7 in 2020 to 2022 to 17 in 2023 to 2025. The site has an interactive dashboard, a historical limits signal detection page, and a section on what passive recall data can and can't show. It is an independent project using public data.
 - **Tools:** R (tidyverse, httr2, rvest), Quarto, Observable JS and Observable Plot, GitHub Pages
@@ -222,7 +253,7 @@ What do 26 years of bicycle recalls say about which parts fail? I treated recall
 </details>
 
 <details>
-<summary><b>📐 Gravel geometry explorer: published geometry, compared and drawn to scale</b></summary>
+<summary><b>📐 Gravel geometry explorer: compared, explained, and test-ridden on paper</b></summary>
 
 How different are gravel bikes really, once you look past the marketing? I typed in every size of 25 current gravel bikes from 20 brands from the manufacturers' own charts, checked each chart against itself, and built a site to explore them: a stack and reach scatter, side-by-side comparisons drawn to scale, a stick-figure rider on every size with fit flags calibrated against manufacturers' size charts, a geometry builder, and diagrams of how trail, wheelbase, and bottom bracket drop change handling. A modern vs traditional study compares eight bikes at the handlebar rather than the frame, and estimates where the rider's weight sits on every size from body segment masses. A page of five small epi studies applies Bland–Altman agreement, growth-chart centiles, an equity comparison for smaller riders, cluster analysis with Cohen's kappa, and a secular trend comparison of older generations from archived charts. It is an independent project using published data.
 - **Tools:** R (tidyverse, quantreg), Quarto, Observable JS and Observable Plot, GitHub Pages
@@ -231,7 +262,7 @@ How different are gravel bikes really, once you look past the marketing? I typed
 </details>
 
 <details>
-<summary><b>🐦 State of Scotland's Seas: an independent indicator report card</b></summary>
+<summary><b>🐦 State of Scotland's Seas: seabirds, seals, salmon, sea temperature, and protected areas</b></summary>
 
 How are Scotland's seas doing? This reproducible Quarto site summarises five indicators from open and published data, each with a status, trend, confidence rating, limitations, and sources: seabirds after the 2021-22 avian flu outbreak (the featured deep dive, with a scrolling story), harbour and grey seals, wild Atlantic salmon, sea temperature, and marine protected area coverage against 30x30. A framework map links each indicator to the Scottish, UK, OSPAR, and global targets it reports against. It is an independent project, not an official assessment.
 - **Tools:** R (tidyverse, sf, leaflet, gt, reactable), Quarto (closeread), Observable JS and D3, GitHub Pages
