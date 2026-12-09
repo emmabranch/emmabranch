@@ -11,7 +11,7 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-white-christmas/"><img src="images/bc-white-christmas.png" alt="Will it be a white Christmas?"></a>
 <p><b><a href="https://emmabranch.github.io/bc-white-christmas/">Will it be a white Christmas?</a></b><br>Odds of snow on Christmas morning at 211 BC places since 1955, how they have changed by decade, and a map to look up your town.</p>
-<p><i>R · Quarto · plotly · Leaflet</i><br><a href="https://emmabranch.github.io/bc-white-christmas/">Live site</a> · <a href="https://github.com/emmabranch/bc-white-christmas">Code</a></p>
+<p><i>R · Quarto · Plotly · Leaflet</i><br><a href="https://emmabranch.github.io/bc-white-christmas/">Live site</a> · <a href="https://github.com/emmabranch/bc-white-christmas">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-cascadia-scenario/"><img src="images/bc-cascadia-scenario.png" alt="The Big One, Block by Block"></a>
@@ -23,7 +23,7 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-bear-conflict/"><img src="images/bc-bear-conflict.png" alt="Bears, berries, and bins"></a>
 <p><b><a href="https://emmabranch.github.io/bc-bear-conflict/">Bears, berries, and bins</a></b><br>Black bear conflict calls and outcomes in BC since 2011, with count models testing salmon, weather, and wildfire.</p>
-<p><i>R · Quarto · plotly · Leaflet</i><br><a href="https://emmabranch.github.io/bc-bear-conflict/">Live site</a> · <a href="https://github.com/emmabranch/bc-bear-conflict">Code</a></p>
+<p><i>R · Quarto · Plotly · Leaflet</i><br><a href="https://emmabranch.github.io/bc-bear-conflict/">Live site</a> · <a href="https://github.com/emmabranch/bc-bear-conflict">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-sasquatch/"><img src="images/bc-sasquatch.png" alt="Where would Sasquatch live?"></a>
@@ -70,7 +70,7 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-wildfire-bigquery/"><img src="images/bc-wildfire-bigquery.png" alt="BC wildfire history"></a>
-<p><b><a href="https://emmabranch.github.io/bc-wildfire-bigquery/">BC wildfire history</a></b><br>76 fire seasons analysed with SQL and BigQuery GIS: not more fires, but far more area burned.</p>
+<p><b><a href="https://emmabranch.github.io/bc-wildfire-bigquery/">BC wildfire history</a></b><br>76 fire seasons analyzed with SQL and BigQuery GIS: not more fires, but far more area burned.</p>
 <p><i>SQL · BigQuery GIS · R</i><br><a href="https://emmabranch.github.io/bc-wildfire-bigquery/">Live site</a> · <a href="https://github.com/emmabranch/bc-wildfire-bigquery">Code</a></p>
 </td>
 <td width="50%" valign="top">
@@ -83,23 +83,23 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <td width="50%" valign="top">
 <a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/"><img src="images/bc-salmon-explorer.png" alt="BC Salmon Explorer"></a>
 <p><b><a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/">BC Salmon Explorer</a></b><br>A Shiny app mapping 6,988 spawning streams, with Conservation Unit trends from mixed models.</p>
-<p><i>R · Shiny · leaflet</i><br><a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/">Live app</a> · <a href="https://github.com/emmabranch/bc-salmon-explorer">Code</a></p>
+<p><i>R · Shiny · Leaflet</i><br><a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/">Live app</a> · <a href="https://github.com/emmabranch/bc-salmon-explorer">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/vch-climate-equity-profile/"><img src="images/vch-climate-equity-profile.png" alt="VCH climate equity profile"></a>
 <p><b><a href="https://emmabranch.github.io/vch-climate-equity-profile/">VCH climate equity profile</a></b><br>Social vulnerability to heat and smoke, alongside green cover, with a briefing note.</p>
-<p><i>R · leaflet · Quarto</i><br><a href="https://emmabranch.github.io/vch-climate-equity-profile/">Live site</a> · <a href="https://github.com/emmabranch/vch-climate-equity-profile">Code</a></p>
+<p><i>R · Leaflet · Quarto</i><br><a href="https://emmabranch.github.io/vch-climate-equity-profile/">Live site</a> · <a href="https://github.com/emmabranch/vch-climate-equity-profile">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/scotland-seas-indicators/"><img src="images/scotland-seas-indicators.png" alt="State of Scotland's Seas"></a>
 <p><b><a href="https://emmabranch.github.io/scotland-seas-indicators/">State of Scotland's Seas</a></b><br>An independent indicator report card: seabirds after avian flu, seals, salmon, sea temperature, and protected areas.</p>
-<p><i>R · Quarto · leaflet · Observable JS</i><br><a href="https://emmabranch.github.io/scotland-seas-indicators/">Live site</a> · <a href="https://github.com/emmabranch/scotland-seas-indicators">Code</a></p>
+<p><i>R · Quarto · Leaflet · Observable JS</i><br><a href="https://emmabranch.github.io/scotland-seas-indicators/">Live site</a> · <a href="https://github.com/emmabranch/scotland-seas-indicators">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bike-recall-surveillance/"><img src="images/bike-recall-surveillance.png" alt="Bike recall surveillance"></a>
-<p><b><a href="https://emmabranch.github.io/bike-recall-surveillance/">Bike recall surveillance</a></b><br>508 bicycle, e-bike, and component recalls in the US and Canada, read like surveillance data.</p>
+<p><b><a href="https://emmabranch.github.io/bike-recall-surveillance/">Bike recall surveillance</a></b><br>503 bicycle, e-bike, and component recall events in the US and Canada, read like surveillance data.</p>
 <p><i>R · Quarto · Observable JS</i><br><a href="https://emmabranch.github.io/bike-recall-surveillance/">Live site</a> · <a href="https://github.com/emmabranch/bike-recall-surveillance">Code</a></p>
 </td>
 </tr>
@@ -134,7 +134,7 @@ Who lives where a magnitude 9.0 Cascadia earthquake would do the most damage? Th
 </details>
 
 <details>
-<summary><b>🐻 Bears, berries, and bins: black bear conflict calls and outcomes in British Columbia, 2011 to 2026, and what tracks them</b></summary>
+<summary><b>🐻 Bears, berries, and bins: black bear conflict in BC, 2011 to 2026</b></summary>
 
 How often do people in BC call about black bears, how often does a call end with a bear being killed, and do the usual explanations hold up? This project reads the BC Conservation Officer Service predator statistics (monthly, April 2011 to 2026) and treats conflict calls as surveillance data. It models trends and seasonality with negative binomial regression, flags unusually busy years with observed versus expected counts and prediction intervals, calculates outcome rates per 100 attended calls with a sensitivity analysis for the 2025 change from "destroyed" to "dispatched" and "euthanized", and tests salmon spawners, spring and summer weather, and area burned as explanations. The site has interactive plotly charts and a Leaflet map of bears killed by community. It is analysis-only: the source tables are not reproduced or redistributed.
 - **Tools:** R (MASS, xml2, pdftools, plotly, leaflet), Quarto
@@ -183,7 +183,7 @@ How do you get from a REDCap project to clean, analysis-ready data and a report 
 <summary><b>🏘️ BC municipal housing indicators: a scorecard for 40 municipalities</b></summary>
 
 How are the 40 BC municipalities with provincial housing targets doing on supply, need, affordability, and rental vacancy? I built a reproducible R pipeline that combines Statistics Canada Census data, CMHC rental and construction data, and *Housing Supply Act* target results into a tidy indicator database, with an indicator framework that sets out the definition, source, comparator, status rule, and limitations for each of nine indicators. A Quarto dashboard shows red, amber, and green status against targets and BC benchmarks, with an interactive map, and a parameterised template renders a two-page report card for every municipality. Data quality checks caught 6 of 40 incorrect geography codes, the pipeline reproduces Statistics Canada's published BC core housing need rates exactly, and each hand-compiled target value records its source and whether it was verified. Year 1 housing target results are available for 30 of the 40 municipalities so far, and 18 of those 30 met their target. This is a learning project using public data, not affiliated with BC Housing or the Government of BC.
-- **Tools:** R (tidyverse, cansim, cmhc, sf, leaflet, reactable), Quarto dashboards and parameterised reports, GitHub Pages
+- **Tools:** R (tidyverse, cansim, cmhc, sf, leaflet, reactable), Quarto dashboards and parameterized reports, GitHub Pages
 - [Live site](https://emmabranch.github.io/bc-housing-indicators/) | [Example report card](https://emmabranch.github.io/bc-housing-indicators/reports/vancouver.html) | [Code](https://github.com/emmabranch/bc-housing-indicators)
 
 </details>
@@ -209,7 +209,7 @@ How do you turn decades of hand-collected ocean temperatures into data others ca
 <details>
 <summary><b>🔥 BC wildfire history: fewer fires, but more large ones and more area burned</b></summary>
 
-Is British Columbia seeing more wildfires, or just bigger ones? I loaded 76 fire seasons of BC Wildfire Service records (about 225,000 fire points and perimeters, 1950 to 2025) into Google BigQuery and analysed them with SQL and BigQuery GIS. The number of fires each year hasn't increased, but area burned has soared: from 2020 to 2025, an average of 1.1 million hectares burned each year, around ten times the average in earlier decades. A spatial query shows how much land has burned within 50 km of five BC communities, decade by decade.
+Is British Columbia seeing more wildfires, or just bigger ones? I loaded 76 fire seasons of BC Wildfire Service records (about 225,000 fire points and perimeters, 1950 to 2025) into Google BigQuery and analyzed them with SQL and BigQuery GIS. The number of fires each year hasn't increased, but area burned has soared: from 2020 to 2025, an average of 1.1 million hectares burned each year, around ten times the average in earlier decades. A spatial query shows how much land has burned within 50 km of five BC communities, decade by decade.
 - **Tools:** Google BigQuery, BigQuery GIS, SQL, R (bcdata, sf, bigrquery, ggplot2)
 - [Live site](https://emmabranch.github.io/bc-wildfire-bigquery/) | [Code](https://github.com/emmabranch/bc-wildfire-bigquery)
 
@@ -264,7 +264,7 @@ How different are gravel bikes really, once you look past the marketing? I typed
 <details>
 <summary><b>🐦 State of Scotland's Seas: seabirds, seals, salmon, sea temperature, and protected areas</b></summary>
 
-How are Scotland's seas doing? This reproducible Quarto site summarises five indicators from open and published data, each with a status, trend, confidence rating, limitations, and sources: seabirds after the 2021-22 avian flu outbreak (the featured deep dive, with a scrolling story), harbour and grey seals, wild Atlantic salmon, sea temperature, and marine protected area coverage against 30x30. A framework map links each indicator to the Scottish, UK, OSPAR, and global targets it reports against. It is an independent project, not an official assessment.
+How are Scotland's seas doing? This reproducible Quarto site summarizes five indicators from open and published data, each with a status, trend, confidence rating, limitations, and sources: seabirds after the 2021-22 avian flu outbreak (the featured deep dive, with a scrolling story), harbour and grey seals, wild Atlantic salmon, sea temperature, and marine protected area coverage against 30x30. A framework map links each indicator to the Scottish, UK, OSPAR, and global targets it reports against. It is an independent project, not an official assessment.
 - **Tools:** R (tidyverse, sf, leaflet, gt, reactable), Quarto (closeread), Observable JS and D3, GitHub Pages
 - [Live site](https://emmabranch.github.io/scotland-seas-indicators/) | [Code](https://github.com/emmabranch/scotland-seas-indicators)
 
