@@ -9,111 +9,124 @@ I'm an epidemiologist and data analyst in British Columbia, and a PhD candidate 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://emmabranch.github.io/bc-avalanche-deaths/"><img src="images/bc-avalanche-deaths.png" alt="Danger rated: avalanche deaths in BC"></a>
+<p><b><a href="https://emmabranch.github.io/bc-avalanche-deaths/">Danger rated: avalanche deaths in BC</a></b><br>Fatal avalanches in BC compared with the forecast danger rating, 2011/12 to 2025/26: rates and rate ratios by danger level, who, doing what, and where, from Avalanche Canada data.</p>
+<p><i>R · Quarto · Plotly · Observable JS</i><br><a href="https://emmabranch.github.io/bc-avalanche-deaths/">Live site</a> · <a href="https://github.com/emmabranch/bc-avalanche-deaths">Code</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-white-christmas/"><img src="images/bc-white-christmas.png" alt="Will it be a white Christmas?"></a>
 <p><b><a href="https://emmabranch.github.io/bc-white-christmas/">Will it be a white Christmas?</a></b><br>Odds of snow on Christmas morning at 211 BC places since 1955, how they have changed by decade, and a map to look up your town.</p>
 <p><i>R · Quarto · Plotly · Leaflet</i><br><a href="https://emmabranch.github.io/bc-white-christmas/">Live site</a> · <a href="https://github.com/emmabranch/bc-white-christmas">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-cascadia-scenario/"><img src="images/bc-cascadia-scenario.png" alt="The Big One, Block by Block"></a>
 <p><b><a href="https://emmabranch.github.io/bc-cascadia-scenario/">The Big One, Block by Block</a></b><br>Who lives where NRCan's Cascadia M9.0 earthquake scenario would do the most damage, for 5,584 neighbourhoods in southwest BC.</p>
 <p><i>R · Quarto · Observable Plot · Leaflet</i><br><a href="https://emmabranch.github.io/bc-cascadia-scenario/">Live site</a> · <a href="https://github.com/emmabranch/bc-cascadia-scenario">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-bear-conflict/"><img src="images/bc-bear-conflict.png" alt="Bears, berries, and bins"></a>
 <p><b><a href="https://emmabranch.github.io/bc-bear-conflict/">Bears, berries, and bins</a></b><br>Black bear conflict calls and outcomes in BC since 2011, with count models testing salmon, weather, and wildfire.</p>
 <p><i>R · Quarto · Plotly · Leaflet</i><br><a href="https://emmabranch.github.io/bc-bear-conflict/">Live site</a> · <a href="https://github.com/emmabranch/bc-bear-conflict">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-sasquatch/"><img src="images/bc-sasquatch.png" alt="Where would Sasquatch live?"></a>
 <p><b><a href="https://emmabranch.github.io/bc-sasquatch/">Where would Sasquatch live?</a></b><br>A species distribution model for Sasquatch reports in BC, used to show what observer bias does to a habitat map.</p>
 <p><i>R · MaxEnt · Quarto · Leaflet</i><br><a href="https://emmabranch.github.io/bc-sasquatch/">Live site</a> · <a href="https://github.com/emmabranch/bc-sasquatch">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/chronic-disease-sex-gaps/"><img src="images/chronic-disease-sex-gaps.png" alt="Tipping the Scales"></a>
 <p><b><a href="https://emmabranch.github.io/chronic-disease-sex-gaps/">Tipping the Scales</a></b><br>Sex differences in recorded rates of 21 chronic conditions, for every province and territory, 2000 to 2024.</p>
 <p><i>Python · Quarto · JavaScript</i><br><a href="https://emmabranch.github.io/chronic-disease-sex-gaps/">Live site</a> · <a href="https://github.com/emmabranch/chronic-disease-sex-gaps">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/salish-sea-whales/"><img src="images/salish-sea-whales.png" alt="Whales of the Salish Sea"></a>
 <p><b><a href="https://emmabranch.github.io/salish-sea-whales/">Whales of the Salish Sea</a></b><br>More whales, or more watchers? An interactive story about 13,000 whale sightings.</p>
 <p><i>R · D3 · Quarto closeread</i><br><a href="https://emmabranch.github.io/salish-sea-whales/">Live site</a> · <a href="https://github.com/emmabranch/salish-sea-whales">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/redcap-starter-kit/"><img src="images/redcap-starter-kit.png" alt="REDCap starter kit"></a>
 <p><b><a href="https://emmabranch.github.io/redcap-starter-kit/">REDCap starter kit</a></b><br>A national health survey rebuilt as a REDCap project, then cleaned, quality-checked, and analyzed with survey weights: who in BC has no regular health care provider.</p>
 <p><i>R · REDCap · Quarto · Leaflet</i><br><a href="https://emmabranch.github.io/redcap-starter-kit/">Live site</a> · <a href="https://github.com/emmabranch/redcap-starter-kit">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-housing-indicators/"><img src="images/bc-housing-indicators.png" alt="BC municipal housing indicators"></a>
 <p><b><a href="https://emmabranch.github.io/bc-housing-indicators/">BC municipal housing indicators</a></b><br>A documented red, amber, and green scorecard for the 40 municipalities with housing targets.</p>
 <p><i>R · Quarto dashboard</i><br><a href="https://emmabranch.github.io/bc-housing-indicators/">Live site</a> · <a href="https://github.com/emmabranch/bc-housing-indicators">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-lightstation-qc/"><img src="images/bc-lightstation-qc.png" alt="BC lightstation sea temperatures"></a>
 <p><b><a href="https://emmabranch.github.io/bc-lightstation-qc/">BC lightstation sea temperatures</a></b><br>QARTOD quality control for about 140,000 daily ocean temperatures, published with a DOI.</p>
 <p><i>R · ERDDAP · NetCDF</i><br><a href="https://emmabranch.github.io/bc-lightstation-qc/">Live site</a> · <a href="https://github.com/emmabranch/bc-lightstation-qc">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-fish-stock-status/"><img src="images/bc-fish-stock-status.png" alt="BC fish stock status"></a>
 <p><b><a href="https://emmabranch.github.io/bc-fish-stock-status/">BC fish stock status</a></b><br>An exploratory rapid assessment toolkit for ten BC fish and shellfish stocks.</p>
 <p><i>R · Quarto · closeread</i><br><a href="https://emmabranch.github.io/bc-fish-stock-status/">Live site</a> · <a href="https://github.com/emmabranch/bc-fish-stock-status">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bc-wildfire-bigquery/"><img src="images/bc-wildfire-bigquery.png" alt="BC wildfire history"></a>
 <p><b><a href="https://emmabranch.github.io/bc-wildfire-bigquery/">BC wildfire history</a></b><br>76 fire seasons analyzed with SQL and BigQuery GIS: not more fires, but far more area burned.</p>
 <p><i>SQL · BigQuery GIS · R</i><br><a href="https://emmabranch.github.io/bc-wildfire-bigquery/">Live site</a> · <a href="https://github.com/emmabranch/bc-wildfire-bigquery">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/ontario-claims-caribou/"><img src="images/ontario-claims-caribou.png" alt="Ontario mining claims and caribou"></a>
 <p><b><a href="https://emmabranch.github.io/ontario-claims-caribou/">Ontario mining claims and caribou</a></b><br>Active mining claims cover about 50,900 km², or 10.6%, of Ontario's woodland caribou ranges.</p>
 <p><i>Python · R · QGIS</i><br><a href="https://emmabranch.github.io/ontario-claims-caribou/">Live site</a> · <a href="https://github.com/emmabranch/ontario-claims-caribou">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/"><img src="images/bc-salmon-explorer.png" alt="BC Salmon Explorer"></a>
 <p><b><a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/">BC Salmon Explorer</a></b><br>A Shiny app mapping 6,988 spawning streams, with Conservation Unit trends from mixed models.</p>
 <p><i>R · Shiny · Leaflet</i><br><a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/">Live app</a> · <a href="https://github.com/emmabranch/bc-salmon-explorer">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/vch-climate-equity-profile/"><img src="images/vch-climate-equity-profile.png" alt="VCH climate equity profile"></a>
 <p><b><a href="https://emmabranch.github.io/vch-climate-equity-profile/">VCH climate equity profile</a></b><br>Social vulnerability to heat and smoke, alongside green cover, with a briefing note.</p>
 <p><i>R · Leaflet · Quarto</i><br><a href="https://emmabranch.github.io/vch-climate-equity-profile/">Live site</a> · <a href="https://github.com/emmabranch/vch-climate-equity-profile">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/scotland-seas-indicators/"><img src="images/scotland-seas-indicators.png" alt="State of Scotland's Seas"></a>
 <p><b><a href="https://emmabranch.github.io/scotland-seas-indicators/">State of Scotland's Seas</a></b><br>An independent indicator report card: seabirds after avian flu, seals, salmon, sea temperature, and protected areas.</p>
 <p><i>R · Quarto · Leaflet · Observable JS</i><br><a href="https://emmabranch.github.io/scotland-seas-indicators/">Live site</a> · <a href="https://github.com/emmabranch/scotland-seas-indicators">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/bike-recall-surveillance/"><img src="images/bike-recall-surveillance.png" alt="Bike recall surveillance"></a>
 <p><b><a href="https://emmabranch.github.io/bike-recall-surveillance/">Bike recall surveillance</a></b><br>503 bicycle, e-bike, and component recall events in the US and Canada, read like surveillance data.</p>
 <p><i>R · Quarto · Observable JS</i><br><a href="https://emmabranch.github.io/bike-recall-surveillance/">Live site</a> · <a href="https://github.com/emmabranch/bike-recall-surveillance">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://emmabranch.github.io/gravel-geometry/"><img src="images/gravel-geometry.png" alt="Gravel geometry explorer"></a>
 <p><b><a href="https://emmabranch.github.io/gravel-geometry/">Gravel geometry explorer</a></b><br>25 gravel bikes compared and drawn to scale, with a rider overlay, a fit matcher, a modern vs traditional study, and five epi studies.</p>
 <p><i>R · Quarto · Observable JS</i><br><a href="https://emmabranch.github.io/gravel-geometry/">Live site</a> · <a href="https://github.com/emmabranch/gravel-geometry">Code</a></p>
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
 ### More about each project
+
+<details>
+<summary><b>⛏️ Danger rated: avalanche deaths in BC, 2011/12 to 2025/26</b></summary>
+
+Who dies in avalanches in British Columbia, doing what, where, and on days of which forecast danger rating? This project uses 94 fatal avalanche incidents (120 deaths) from Avalanche Canada, each matched to the public forecast danger rating for its location and day. It calculates fatal incidents per 1,000 forecast-days at each alpine danger level with exact Poisson 95% confidence intervals, and estimates rate ratios against moderate danger with Poisson regression, using forecast-days as the offset and adjusting for season. Compared with moderate danger, the rate was 4.1 times higher at considerable (95% CI 2.1 to 8.0) and 5.6 times higher at high (2.6 to 12.0). It adds a test for trend, a weekend rate ratio, ten sensitivity analyses, and exposure scenarios for the missing denominator, including an interactive what-if tool. Results are aggregate only, with no identifying details. It is an independent project, not affiliated with or endorsed by Avalanche Canada.
+- **Tools:** R (dplyr, sf, MASS), plotly, Observable JS, Quarto
+- [Live site](https://emmabranch.github.io/bc-avalanche-deaths/) | [Code](https://github.com/emmabranch/bc-avalanche-deaths)
+
+</details>
 
 <details>
 <summary><b>🎄 Will it be a white Christmas? Odds of snow on Christmas morning in BC, 1955 to 2025</b></summary>
